@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+    <linearGradient id="pwAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2EAD33" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="16" fill="url(#pwBg)"/>
+  <rect x="2" y="2" width="596" height="336" rx="14" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Console Header Bar -->
+  <path d="M 0 16 C 0 7, 7 0, 16 0 L 584 0 C 593 0, 600 7, 600 16 L 600 48 L 0 48 Z" fill="#111827"/>
+  <circle cx="28" cy="24" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="48" cy="24" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="68" cy="24" r="6" fill="#10B981" opacity="0.8"/>
+  <text x="100" y="28" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">playwright test --project=all --reporter=html</text>
+
+  <!-- Multi-Browser Test Tags -->
+  <g transform="translate(410, 15)">
+    <rect width="52" height="18" rx="4" fill="#2563EB" fill-opacity="0.3"/>
+    <text x="7" y="13" fill="#60A5FA" font-family="'Inter', sans-serif" font-size="9" font-weight="700">Chromium</text>
+    <rect x="58" width="46" height="18" rx="4" fill="#F97316" fill-opacity="0.3"/>
+    <text x="65" y="13" fill="#FB923C" font-family="'Inter', sans-serif" font-size="9" font-weight="700">Firefox</text>
+    <rect x="110" width="46" height="18" rx="4" fill="#06B6D4" fill-opacity="0.3"/>
+    <text x="118" y="13" fill="#38BDF8" font-family="'Inter', sans-serif" font-size="9" font-weight="700">WebKit</text>
+  </g>
+
+  <!-- Terminal Window Content -->
+  <g transform="translate(30, 68)">
+    <text x="0" y="15" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11">Running 150 tests using 4 workers</text>
+
+    <!-- Passing suite 1 -->
+    <text x="0" y="42" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11">✓</text>
+    <text x="20" y="42" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="11">[chromium] › e2e/leads/createLead.spec.js:14 › verify new customer acquisition flow (1.2s)</text>
+
+    <!-- Passing suite 2 -->
+    <text x="0" y="68" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11">✓</text>
+    <text x="20" y="68" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="11">[firefox] › e2e/booking/unitReservation.spec.js:28 › POM: UnitDetailsPage.reserveUnit() (1.6s)</text>
+
+    <!-- Passing suite 3 -->
+    <text x="0" y="94" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11">✓</text>
+    <text x="20" y="94" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="11">[webkit] › e2e/auth/rbacPermissions.spec.js:45 › verify role restrictions &amp; redirect (890ms)</text>
+
+    <!-- Passing suite 4 -->
+    <text x="0" y="120" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11">✓</text>
+    <text x="20" y="120" fill="#E2E8F0" font-family="'JetBrains Mono', monospace" font-size="11">[chromium] › e2e/reports/exportAudit.spec.js:12 › automated CSV &amp; PDF download validation (1.1s)</text>
+
+    <!-- Progress Bar -->
+    <rect x="0" y="145" width="540" height="8" rx="4" fill="#1F2937"/>
+    <rect x="0" y="145" width="540" height="8" rx="4" fill="url(#pwAccent)"/>
+
+    <!-- Bottom summary status card -->
+    <g transform="translate(0, 170)">
+      <rect width="540" height="75" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+      <text x="20" y="28" fill="#34D399" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700">150 passed (100%)</text>
+      <text x="20" y="52" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="11">Execution Time: 42.4s | Page Object Model: 12 Page Classes | Parallel Workers: 4</text>
+      <text x="410" y="42" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">~60% EFFORT CUT</text>
+    </g>
+  </g>
+</svg>

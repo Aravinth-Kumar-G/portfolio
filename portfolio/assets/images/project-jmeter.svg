@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="jmeterBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="graphFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="16" fill="url(#jmeterBg)"/>
+  <rect x="2" y="2" width="596" height="336" rx="14" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Header Bar -->
+  <path d="M 0 16 C 0 7, 7 0, 16 0 L 584 0 C 593 0, 600 7, 600 16 L 600 48 L 0 48 Z" fill="#1E293B" opacity="0.7"/>
+  <circle cx="28" cy="24" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="48" cy="24" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="68" cy="24" r="6" fill="#10B981" opacity="0.8"/>
+  <text x="100" y="28" fill="#A855F7" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700">APACHE JMETER — PERFORMANCE &amp; LOAD BENCHMARK</text>
+
+  <!-- Metric Badges Top -->
+  <g transform="translate(25, 60)">
+    <rect width="125" height="48" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="12" y="20" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="9">CONCURRENT USERS</text>
+    <text x="12" y="38" fill="#38BDF8" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700">500 Users</text>
+
+    <rect x="140" width="125" height="48" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="152" y="20" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="9">AVG RESPONSE TIME</text>
+    <text x="152" y="38" fill="#34D399" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700">186 ms</text>
+
+    <rect x="280" width="125" height="48" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="292" y="20" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="9">THROUGHPUT</text>
+    <text x="292" y="38" fill="#C084FC" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700">850 req/sec</text>
+
+    <rect x="420" width="130" height="48" rx="6" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="432" y="20" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="9">ERROR RATE</text>
+    <text x="432" y="38" fill="#10B981" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700">0.00%</text>
+  </g>
+
+  <!-- Performance Response Graph -->
+  <g transform="translate(25, 125)">
+    <rect width="550" height="185" rx="8" fill="#030712" stroke="#1E293B" stroke-width="1"/>
+    <!-- Grid Lines -->
+    <line x1="40" y1="35" x2="520" y2="35" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="4"/>
+    <line x1="40" y1="75" x2="520" y2="75" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="4"/>
+    <line x1="40" y1="115" x2="520" y2="115" stroke="#1E293B" stroke-width="0.7" stroke-dasharray="4"/>
+    <line x1="40" y1="150" x2="520" y2="150" stroke="#334155" stroke-width="1"/>
+
+    <!-- Y Axis Labels -->
+    <text x="10" y="38" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9">400ms</text>
+    <text x="10" y="78" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9">250ms</text>
+    <text x="10" y="118" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9">100ms</text>
+
+    <!-- Curve & Fill Area -->
+    <path d="M 40 135 Q 120 120, 200 95 T 340 70 T 440 60 L 520 55 L 520 150 L 40 150 Z" fill="url(#graphFill)" />
+    <path d="M 40 135 Q 120 120, 200 95 T 340 70 T 440 60 L 520 55" fill="none" stroke="#A855F7" stroke-width="2.5" />
+
+    <!-- Secondary Throughput Curve -->
+    <path d="M 40 145 Q 150 140, 260 110 T 400 80 T 520 65" fill="none" stroke="#06B6D4" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <!-- Points on curve -->
+    <circle cx="200" cy="95" r="4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="340" cy="70" r="4" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="520" cy="55" r="4" fill="#34D399" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <text x="60" y="172" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Ramp-Up: 60s</text>
+    <text x="240" y="172" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="10">Steady State Load: 500 Threads</text>
+    <text x="440" y="172" fill="#34D399" font-family="'Inter', sans-serif" font-size="10">✓ SLA Maintained (&lt;500ms)</text>
+  </g>
+</svg>
